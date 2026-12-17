@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**asinemaktas/asinemaktas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I'm a Computer Engineering graduate interested in backend development, artificial intelligence, and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, building software projects, and improving my technical skills.
+
+## 🎓 Education
+
+- Computer Engineering – Düzce University
+- Erasmus+ Exchange Program – Gdańsk University of Technology, Poland
+
+## 📂 Projects
+
+- Campus Lost and Found Application
+- Vehicle Detection with YOLOv8
+- Customer Churn Prediction
+- Real-Time Satellite Visualization
+
+## 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/asinemaktas)
